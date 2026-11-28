@@ -1,3 +1,7 @@
+// Name: Nick Irish Perez
+// Section: IV-BSIT A
+// Activity: N2 - Modular Calculator 
+// Date: November 28, 2026
 
 const operations = require("./operations");
 const formatResult = require("./formatter");
