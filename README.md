@@ -1,8 +1,8 @@
 # ELEC3-Nodejs-Perez
 
-**Name:** Nick Irish Perez
-**Section:** IV-BSIT A
-**Course:** ELEC 3 - Node.js
+**Name:** Nick Irish Perez<br>
+**Section:** IV-BSIT A<br>
+**Course:** ELEC 3 - Node.js<br>
 **Instructor:** Carl Gustaf Patrik B. Ferrer
 
 ## Activities
@@ -11,9 +11,9 @@
 
 | Activity | Description | Folder |
 |---|---|---|
-| N1 | (one line about the npm project setup) | [set1/n1-setup](set1/n1-setup) |
-| N2 | (one line about the modular calculator) | [set1/n2-calculator](set1/n2-calculator) |
-| N3 | (one line about the file manager) | [set1/n3-file-manager](set1/n3-file-manager) |
+| N1 | Node.js project setup with npm: checks the Node and npm versions, creates `package.json`, and runs the project with `npm start`. | [set1/n1-setup](set1/n1-setup) |
+| N2 | Command-line calculator split into custom modules (`operations.js`, `formatter.js`) for add, subtract, multiply, divide, and average, with error messages for division by zero and unknown operations. | [set1/n2-calculator](set1/n2-calculator) |
+| N3 | Command-line file manager that can create, read, update, delete, and list files. | [set1/n3-file-manager](set1/n3-file-manager) |
 
 ## How to run
 

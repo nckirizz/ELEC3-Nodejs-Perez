@@ -1,7 +1,7 @@
 // Name: Nick Irish Perez
 // Section: IV-BSIT A
 // Activity: N3 - File Manager with fs and path 
-// Date: November 28, 2026
+// Date: November 29, 2026
 
 
 const fs = require("fs");
