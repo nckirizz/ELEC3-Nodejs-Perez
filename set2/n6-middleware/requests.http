@@ -1,0 +1,23 @@
+GET http://localhost:3000/api/books
+
+###
+
+GET http://localhost:3000/api/books/1
+
+###
+
+POST http://localhost:3000/api/books
+Content-Type: application/json
+
+{"title":"El Filibusterismo","author":"Jose Rizal","year":1891}
+
+###
+
+PUT http://localhost:3000/api/books/1
+Content-Type: application/json
+
+{"year":1888}
+
+###
+
+DELETE http://localhost:3000/api/books/2
