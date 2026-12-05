@@ -41,6 +41,7 @@ The API runs at `http://localhost:3000`. Test GET requests in the browser. For P
 
 ## Error responses
 
+
 All responses are JSON, including errors.
 
 | Status | When it happens |
