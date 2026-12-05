@@ -1,0 +1,12 @@
+{
+  "name": "n5-api",
+  "version": "1.0.0",
+  "description": "REST-style books API built with the Node.js http module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Nick Irish Perez",
+  "license": "ISC",
+  "type": "commonjs"
+}
